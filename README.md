@@ -1,7 +1,11 @@
 # 915 MHz Meshcore Antenna (Stacked Diamond-Element Collinear Antenna)
 
-
 ## Simulation Results:
+
+![Virtual Antenna Profile](/Antenna%20Profile.png)
+![Simulation Performance Graphs](/Sim%20Performance%20Graphs.png  )
+![Simulation X Radiation Pattern](/Radiation%20Pattern%20-%20X.png)
+![Simulation Z Radiation Pattern](/Radiation%20Pattern%20-%20Z.png)
 
 | Freq (MHz) | Gain (dB) | VSWR | Impedance (Ohm) |
 |------------|-----------|------|-----------------|
