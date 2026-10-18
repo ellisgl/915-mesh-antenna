@@ -1,5 +1,7 @@
 # 915 MHz Meshcore Antenna (Stacked Diamond-Element Collinear Antenna)
 
+This design has not been built in real-life (I would love to y'all builds!), and the following simulation numbers are yet to be confirmed, so take them with a grain a salt.
+
 ## Simulation Results:
 
 ![Virtual Antenna Profile](/Antenna%20Profile.png)
