@@ -9,7 +9,7 @@ This design has not been built in real-life (I would love to see y'all builds!),
 ## Simulation Results:
 | Antenna Profile | 3D Rendered Cutaway |
 | --- | --- |
-| ![Virtual Antenna Profile](/Antenna%20Profile.png) | ![Cutaway showing two stacked, flat copper diamond stages inside the shell and illustrative feed routing](antenna-cutaway.png) |
+| ![Virtual Antenna Profile](/Antenna%20Profile.png) | ![Cutaway showing two stacked, flat copper diamond stages inside the shell and illustrative feed routing](renderings/antenna-cutaway.png) |
 
 ![Simulation Performance Graphs](/Sim%20Performance%20Graphs.png  )
 ![Simulation X Radiation Pattern](/Radiation%20Pattern%20-%20X.png)
