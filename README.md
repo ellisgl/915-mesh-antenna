@@ -2,6 +2,10 @@
 
 This design has not been built in real-life (I would love to y'all builds!), and the following simulation numbers are yet to be confirmed, so take them with a grain a salt.
 
+## Visualizations
+
+[Assembled view, cutaway, orbit video, and editable 3D assets](renderings/) based on the NEC model. The enclosure and feed routing are illustrative.
+
 ## Simulation Results:
 
 ![Virtual Antenna Profile](/Antenna%20Profile.png)
