@@ -7,8 +7,10 @@ This design has not been built in real-life (I would love to see y'all builds!),
 [Assembled view, cutaway, orbit video, and editable 3D assets](renderings/) based on the NEC model. The enclosure and feed routing are illustrative.
 
 ## Simulation Results:
+| Antenna Profile | 3D Rendered Cutaway |
+| --- | --- |
+| ![Virtual Antenna Profile](/Antenna%20Profile.png) | ![Cutaway showing two stacked, flat copper diamond stages inside the shell and illustrative feed routing](antenna-cutaway.png) |
 
-![Virtual Antenna Profile](/Antenna%20Profile.png)
 ![Simulation Performance Graphs](/Sim%20Performance%20Graphs.png  )
 ![Simulation X Radiation Pattern](/Radiation%20Pattern%20-%20X.png)
 ![Simulation Z Radiation Pattern](/Radiation%20Pattern%20-%20Z.png)
